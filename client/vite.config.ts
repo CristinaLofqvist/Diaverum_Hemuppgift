@@ -11,7 +11,7 @@ export default defineConfig(({ command }) => {
 
   if (command === 'serve') {
     if (!existsSync(certificatePath) || !existsSync(keyPath)) {
-      throw new Error('Development HTTPS certificate is missing. See the HTTPS setup in client/README.md.')
+      throw new Error('Development HTTPS certificate is missing. See the HTTPS setup in the root README.md.')
     }
 
     https = { cert: readFileSync(certificatePath), key: readFileSync(keyPath) }
